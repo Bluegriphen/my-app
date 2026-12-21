@@ -1,26 +1,123 @@
+
 @import "tailwindcss";
 
+/* Enable class-based dark mode using data-theme */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Light Theme */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+
+  --background: #f7f8fc;
+  --foreground: #19192b;
+
+  --surface: #ffffff;
+  --surface-secondary: #f0edff;
+
+  --primary: #5141c8;
+  --primary-hover: #4031ad;
+  --primary-light: #eeeaff;
+
+  --border: #e5e6ed;
+  --muted: #656779;
+  --muted-foreground: #8a8c9d;
+
+  --success: #16805d;
+  --success-bg: #e5f6ee;
+
+  --warning: #a76512;
+  --warning-bg: #fff3dc;
+
+  --danger: #c44c4c;
 }
 
+/* Dark Theme */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background: #10111d;
+  --foreground: #f5f5fc;
+
+  --surface: #1c1d32;
+  --surface-secondary: #26214f;
+
+  --primary: #b9a8ff;
+  --primary-hover: #cbbfff;
+  --primary-light: #332c5e;
+
+  --border: #33344b;
+  --muted: #b1b1c5;
+  --muted-foreground: #9293a9;
+
+  --success: #75d6ad;
+  --success-bg: #173c35;
+
+  --warning: #f3c779;
+  --warning-bg: #49371c;
+
+  --danger: #ff9999;
+}
+
+/* Tailwind color utilities */
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --color-surface: var(--surface);
+  --color-surface-secondary: var(--surface-secondary);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-light: var(--primary-light);
+
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-success: var(--success);
+  --color-success-bg: var(--success-bg);
+
+  --color-warning: var(--warning);
+  --color-warning-bg: var(--warning-bg);
+
+  --color-danger: var(--danger);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  margin: 0;
+  background-color: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background-color: var(--primary-light);
+  color: var(--foreground);
 }
