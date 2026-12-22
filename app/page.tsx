@@ -1,14 +1,9 @@
-import React from 'react'
-import Footer from './components/Footer'
-import Navbar from './components/Navbar'
+import Skeleton from "./components/Skeleton";
 
-const page = () => {
+export default function HomePage() {
   return (
-    <div>
-      <Navbar/>
-      <Footer/>
-    </div>
+ <div className="w-full  px-[112px] py-[32px] flex flex-col gap-[36px]">
+  <Skeleton/>
+ </div>
   )
 }
-
-export default page
