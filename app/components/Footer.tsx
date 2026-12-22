@@ -14,10 +14,10 @@ const Footer = () => {
         </div>
 
         <nav aria-label="Footer navigation" className="col-span-2 row-start-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 sm:col-span-1 sm:row-start-auto sm:justify-start sm:gap-x-[23px]">
-          <Link href="/" className="text-[12px] font-medium text-[#595A70]">Dashboard</Link>
-          <Link href="/" className="text-[12px] font-medium text-[#595A70]">Projects</Link>
-          <Link href="/" className="text-[12px] font-medium text-[#595A70]">Tasks</Link>
-          <Link href="/" className="text-[12px] font-medium text-[#595A70]">Profile</Link>
+          <Link href="/" className="text-[12px] font-medium text-muted">Dashboard</Link>
+          <Link href="/" className="text-[12px] font-medium text-muted">Projects</Link>
+          <Link href="/" className="text-[12px] font-medium text-muted">Tasks</Link>
+          <Link href="/" className="text-[12px] font-medium text-muted">Profile</Link>
         </nav>
 
         <div className="col-start-2 row-start-1 flex gap-2 sm:col-start-auto sm:row-start-auto">
