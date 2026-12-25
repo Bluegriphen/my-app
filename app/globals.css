@@ -29,6 +29,15 @@
   --warning-bg: #fff3dc;
 
   --danger: #c44c4c;
+
+  --hero-background: var(--primary-light);
+  --hero-foreground: var(--foreground);
+  --hero-badge-background: var(--surface);
+  --hero-badge-foreground: var(--primary);
+  --hero-description: var(--muted);
+  --hero-button-background: var(--primary);
+  --hero-button-foreground: var(--background);
+  --hero-button-hover: var(--primary-hover);
 }
 
 /* Dark Theme */
@@ -56,6 +65,15 @@
   --warning-bg: #49371c;
 
   --danger: #ff9999;
+
+  --hero-background: #201d48;
+  --hero-foreground: #ffffff;
+  --hero-badge-background: #353062;
+  --hero-badge-foreground: #c3b9ff;
+  --hero-description: #d5d0ef;
+  --hero-button-background: #d9d1ff;
+  --hero-button-foreground: #201d48;
+  --hero-button-hover: #c5bcff;
 }
 
 /* Tailwind color utilities */
@@ -81,6 +99,15 @@
   --color-warning-bg: var(--warning-bg);
 
   --color-danger: var(--danger);
+
+  --color-hero-background: var(--hero-background);
+  --color-hero-foreground: var(--hero-foreground);
+  --color-hero-badge-background: var(--hero-badge-background);
+  --color-hero-badge-foreground: var(--hero-badge-foreground);
+  --color-hero-description: var(--hero-description);
+  --color-hero-button-background: var(--hero-button-background);
+  --color-hero-button-foreground: var(--hero-button-foreground);
+  --color-hero-button-hover: var(--hero-button-hover);
 }
 
 /* Global Styles */
